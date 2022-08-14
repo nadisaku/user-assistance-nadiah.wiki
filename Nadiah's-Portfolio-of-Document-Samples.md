@@ -1,4 +1,4 @@
-#Table of Contents:
+# Table of Contents:
 1. [Introduction](#Portfolio-for-Technical-Writing-and-User-Assistance)
 2. [Table of Documents](##Sample-Documents-from-2022)
 3. [Contact Info](#Contact-Info)
