@@ -6,3 +6,5 @@ This is where you will find all documents I have written since 2022.
 Document Name | Document Type | Date Created
 --- | --- | ---
 Sample Document | Placeholder | Placeholder
+
+![Nadiah Sakurai | Logo](https://github.com/nadisaku/user-assistance-nadiah/blob/main/%5BOriginal%20size%5D%20N.S%20(1).png)
